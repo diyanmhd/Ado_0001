@@ -1,0 +1,6 @@
+@Ado_0001_HostAddress = http://localhost:5259
+
+GET {{Ado_0001_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
